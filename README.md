@@ -35,37 +35,49 @@ Cliente web **Tier 1 (Capa de Presentacion)** dentro de la **Arquitectura Client
 ## 3. Estructura Modular por Features
 
 ```text
-src/
-├── components/
-│   └── ui/
-│       └── GoalSemaphoreBadge.tsx
-├── design-system/
-│   ├── tokens.css
-│   └── AchievementCrests.tsx
-├── features/
-│   ├── auth/
-│   ├── vendedor-inicio/
-│   ├── leads/
-│   ├── mensajeria/
-│   ├── vendedor-reportes/
-│   ├── admin-control-leads/
-│   ├── admin-equipo-metas/
-│   ├── admin-reportes-globales/
-│   ├── registry.ts
-│   └── types.ts
-├── services/
-│   ├── http-client.ts
-│   └── socket-client.ts
-├── tests/
-│   ├── setup.ts
-│   └── design-system.test.tsx
-├── utils/
-│   ├── cn.ts
-│   ├── currency-gtq.ts
-│   └── phone-gt.ts
-├── App.tsx
-├── main.tsx
-└── vite-env.d.ts
+crm-empresarial-frontend/
+├── .agents/
+│   ├── README.md
+│   └── skills/
+├── docs/
+│   ├── readme.md
+│   ├── AI.content.md
+│   ├── architecture.md
+│   ├── stack-tech.md
+│   ├── security.md
+│   ├── desicion.md
+│   └── task.md
+└── src/
+    ├── components/
+    │   └── ui/
+    │       └── GoalSemaphoreBadge.tsx
+    ├── design-system/
+    │   ├── tokens.css
+    │   └── AchievementCrests.tsx
+    ├── features/
+    │   ├── auth/
+    │   ├── vendedor-inicio/
+    │   ├── leads/
+    │   ├── mensajeria/
+    │   ├── vendedor-reportes/
+    │   ├── admin-control-leads/
+    │   ├── admin-equipo-metas/
+    │   ├── admin-reportes-globales/
+    │   ├── registry.ts
+    │   └── types.ts
+    ├── services/
+    │   ├── http-client.ts
+    │   └── socket-client.ts
+    ├── tests/
+    │   ├── setup.ts
+    │   └── design-system.test.tsx
+    ├── utils/
+    │   ├── cn.ts
+    │   ├── currency-gtq.ts
+    │   └── phone-gt.ts
+    ├── App.tsx
+    ├── main.tsx
+    └── vite-env.d.ts
 ```
 
 ---
