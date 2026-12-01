@@ -31,8 +31,9 @@ Este archivo registra el estado del modulo actual en `crm-empresarial-frontend`,
 ## 3. Sincronizacion con Git y Obsidian
 
 - **GitHub (`barriosevelyn488-web/crm-empresarial-frontend`):**
-  - `main` y `develop` publicados con commit fundacional `8667089`.
-  - Rama activa: `docs/rocav-living-docs-and-agents`.
+  - `main` y `develop` publicados y sincronizados (`3d36907`).
+- **Vercel (`evelyn-barrios-projects/crm-empresarial-frontend`):**
+  - **Desplegado y en linea (READY):** `https://crm-empresarial-frontend-navy.vercel.app` (region `iad1`, conectado a GitHub y respondiendo `HTTP 200 OK` con cabeceras `HSTS`, `X-Content-Type-Options: nosniff`, `X-Frame-Options: DENY`, `Referrer-Policy` y `Permissions-Policy`).
 - **Obsidian Vault:**
   - Estado: **Pendiente de solicitud expresa de la usuaria** (respetando la regla de preguntar siempre antes de escribir en un vault y jamas guardar tokens/claves).
 
